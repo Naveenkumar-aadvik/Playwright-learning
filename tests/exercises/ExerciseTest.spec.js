@@ -3,20 +3,17 @@ import { expect, test } from "@playwright/test";
 test("Sample test", async ({page}) => {
     
     // loadstate
-
     // await page.goto("https://www.flipkart.com/")
     // await page.waitForLoadState("load")
     // console.log("status is loaded")
 
     // Scroll
-
     // await page.goto("https://www.myntra.com/")
     // await page.mouse.wheel(0,7000)
     // await page.waitForTimeout(2000)
 
 
     // // Drag & Drop
-
     // await page.goto("https://seleniumbase.io/other/drag_and_drop")
     // await page.locator("#drag1").hover()
     // await page.mouse.down()
@@ -26,7 +23,6 @@ test("Sample test", async ({page}) => {
     // await page.waitForTimeout(2000)
 
     // dragTo()
-
     // await page.goto("https://seleniumbase.io/other/drag_and_drop")
     // let src = page.locator("#drag1")
     // let target = page.locator("//div[@id='div1']")
