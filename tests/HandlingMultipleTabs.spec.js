@@ -14,7 +14,7 @@ test("Handling Multiple Tabs",async ({context}) => {
     await demoPage2.getByText("Add to Cart").click()
     console.log(demoPage2.url())
 
-    redbus
+    // redbus
     let redbusPage1 = await context.newPage()
     await redbusPage1.goto("https://www.redbus.in/")
 
@@ -39,8 +39,7 @@ test("Handling Multiple Tabs",async ({context}) => {
     await webshopPage2.waitForLoadState("domcontentloaded");
     await webshopPage2.screenshot({path:"youtube.png"})
 
-    flipkart
-
+    // flipkart
     let flipkartPage1 = await context.newPage()
     await flipkartPage1.goto("https://www.flipkart.com/search?q=shoes&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off")
 
