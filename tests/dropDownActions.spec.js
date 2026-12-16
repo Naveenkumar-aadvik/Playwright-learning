@@ -36,23 +36,34 @@ test("DropDown actions",async ({page}) => {
     // await page.locator("//button[text()='Add']").click()
     // await page.waitForTimeout(3000)
 
-    // custom dropdown
-    await page.goto("https://www.amazon.in")
-    await page.locator("//input[@id='twotabsearchtextbox']").fill("shoe")
-    await page.locator("//div[@role='row']").nth(4).click()
-    await page.locator("//span[@id='a-autoid-0-announce']").click({force:true})
-    await page.locator(".a-dropdown-link").first().waitFor()
-    let options = await page.locator(".a-dropdown-link").all()
-    for(let option of options){
-        let value = await option.textContent()
-        console.log(value)
-        if(value.includes("Best")){
-            await option.click
-        }
-    }
-    await page.waitForTimeout(2000)
+    // // custom dropdown
+    // await page.goto("https://www.amazon.in")
+    // await page.locator("//input[@id='twotabsearchtextbox']").fill("shoe")
+    // await page.locator("//div[@role='row']").nth(4).click()
+    // await page.locator("//span[@id='a-autoid-0-announce']").click({force:true})
+    // await page.locator(".a-dropdown-link").first().waitFor()
+    // let options = await page.locator(".a-dropdown-link").all()
+    // for(let option of options){
+    //     let value = await option.textContent()
+    //     console.log(value)
+    //     if(value.includes("Best")){
+    //         await option.click
+    //     }
+    // }
+    // await page.waitForTimeout(2000)
 
-    // Autosuggest
+    // // Autosuggest
     // await page.goto("https://www.amazon.in/")
     // await page.locator("//input[@id='twotabsearchtextbox']").fill("mobile")
+    // await page.waitForSelector("(//div[@class='s-suggestion s-suggestion-ellipsis-direction'])[1]")
+    // let allValues = await page.locator("(//div[@class='s-suggestion s-suggestion-ellipsis-direction'])[1]").all();
+    // for(let value of allValues){
+    //     let text = await value.textContent();
+    //     if(text.includes("bike")){
+    //         await value.click()
+    //     }
+    // }
+    // await page.waitForTimeout(3000)
+
+
 })

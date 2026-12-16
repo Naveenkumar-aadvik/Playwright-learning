@@ -163,4 +163,18 @@ test("wait statements",async ({page}) => {
         return document.readyState =="interactive"
     })
     await page.locator("#twotabsearchtextbox").fill("tablet")
+
 });
+
+test("page based explicit wait",async ({context}) => {
+
+    // waitForEvent()
+    let page1 = await context.newPage()
+    await page1.goto("https://demoapps.qspiders.com/ui/browser?sublist=0")
+    
+    await Promise.all([
+        page1.waitForEvent("popup"),
+        page1.locator("(//button[text()='view more'])[1]").click()
+    ])
+    
+})
