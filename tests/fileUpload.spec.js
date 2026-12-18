@@ -34,7 +34,7 @@ test("file upload and download",async ({page}) => {
     await page.goto("https://demoapps.qspiders.com/ui/fileUpload?sublist=0")
     console.log(__dirname)
     await page.locator("#resume").setInputFiles(path.join(__dirname,"../../filesample.txt")) // relative path & project directory
-    await page.locator("#resume").setInputFiles("C:/Users/navee/OneDrive/Desktop/filesample.txt") //absolute path
+    // await page.locator("#resume").setInputFiles("C:/Users/navee/OneDrive/Desktop/filesample.txt") //absolute path
     await page.waitForTimeout(2000)
     // removing uploaded files
     await page.locator("#resume").setInputFiles([]) //empty array will remove the uploaded file from the path
