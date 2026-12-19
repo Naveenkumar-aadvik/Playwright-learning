@@ -1,14 +1,7 @@
 import { chromium, firefox, test, webkit } from "@playwright/test";
 
 test("sample test Script", async ({page}) => {
-
-     await page.goto("https://www.flipkart.com/")
-    await page.getByPlaceholder("Search for Products, Brands and More").first().fill("tablet")
-    await page.waitForTimeout(2000)
-    let output = await page.locator("//li[@class='Swx5kP']").all()
-    console.log(output)
     
-
 })
 
 // // 1 - to run all test files  in a project
